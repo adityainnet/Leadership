@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+/* ================= THEME ================= */
+:root {
+  --background: 222 47% 6%;
+  --foreground: 210 40% 96%;
+
+  --card: 222 40% 10%;
+  --card-foreground: 210 40% 96%;
+
+  --popover: 222 40% 10%;
+  --popover-foreground: 210 40% 96%;
+
+  --primary: 192 91% 56%;
+  --primary-foreground: 222 47% 6%;
+
+  --secondary: 222 30% 16%;
+  --secondary-foreground: 210 40% 90%;
+
+  --muted: 222 30% 14%;
+  --muted-foreground: 215 20% 55%;
+
+  --accent: 252 70% 65%;
+  --accent-foreground: 210 40% 96%;
+
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+
+  --border: 222 20% 18%;
+  --input: 222 20% 18%;
+  --ring: 192 91% 56%;
+
+  --radius: 0.75rem;
+
+  --sidebar-background: 222 40% 8%;
+  --sidebar-foreground: 210 40% 90%;
+  --sidebar-primary: 192 91% 56%;
+  --sidebar-primary-foreground: 222 47% 6%;
+  --sidebar-accent: 222 30% 14%;
+  --sidebar-accent-foreground: 210 40% 90%;
+  --sidebar-border: 222 20% 18%;
+  --sidebar-ring: 192 91% 56%;
+
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* Dark mode (same values, optional override) */
+.dark {
+  --background: 222 47% 6%;
+  --foreground: 210 40% 96%;
+  --card: 222 40% 10%;
+  --card-foreground: 210 40% 96%;
+  --popover: 222 40% 10%;
+  --popover-foreground: 210 40% 96%;
+  --primary: 192 91% 56%;
+  --primary-foreground: 222 47% 6%;
+  --secondary: 222 30% 16%;
+  --secondary-foreground: 210 40% 90%;
+  --muted: 222 30% 14%;
+  --muted-foreground: 215 20% 55%;
+  --accent: 252 70% 65%;
+  --accent-foreground: 210 40% 96%;
+  --destructive: 0 63% 31%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 222 20% 18%;
+  --input: 222 20% 18%;
+  --ring: 192 91% 56%;
+}
+
+/* ================= BASE ================= */
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+    outline-color: hsl(var(--ring) / 0.5);
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    font-family: var(--font-body);
+  }
+}
